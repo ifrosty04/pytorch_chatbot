@@ -1,0 +1,6 @@
+# Trained model and artifacts
+chatbot_model.pth
+dimensions.json
+
+# Python cache
+__pycache__/
